@@ -1,4 +1,4 @@
-# Jelly-Jams-
+# Jelly-Jams
 
 Overview
 
