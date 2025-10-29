@@ -4,7 +4,7 @@ Overview
 
 Description
 
-Jelly Jams is a mood based music hub that connects your favorite streaming platforms suhc as Spotify, Apple Music, Musi, and SoundCloud into one interactive and customizable experience. The app focuses on how users feel, allowing them to discover, organize, and share music that matches their emotions and energy. Users can select their mood, explore personalized playlists, and share music with friends while tracking their daily emotional trends. Jelly Jams blends personalization with social connection and gamification through leaderboards and cross-platform integration.
+Jelly Jams is a mood based music hub that connects your favorite streaming platforms such as Spotify, Apple Music, Musi, and SoundCloud into one interactive and customizable experience. The app focuses on how users feel, allowing them to discover, organize, and share music that matches their emotions and energy. Users can select their mood, explore personalized playlists, and share music with friends while tracking their daily emotional trends. Jelly Jams blends personalization with social connection and gamification through leaderboards and cross-platform integration.
 
 App Evaluation
 
