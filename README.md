@@ -104,17 +104,8 @@ Manage account, app customization, help, and streaming connections.
 
 Tab Navigation (Tab to Screen)
 
-[fill out your first tab]
-[fill out your second tab]
-[fill out your third tab]
-Flow Navigation (Screen to Screen)
-
-[list first screen here]
-[list screen navigation here]
-…
-[list second screen here]
-[list screen navigation here]
-…
+[![Kapture 2025-11-17 at 16 25 34](https://github.com/user-attachments/assets/d4174777-83ac-496e-b57e-f930c7203cb8)
+as of November 14th
 
 
 Wireframes:
